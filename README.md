@@ -1,6 +1,8 @@
 # 💫 About Me:
 👋Hi, I'm Ronit Raj<br><br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💻MERN stack Developer | Frontend-Focused<br>⚡ Fun fact
 
+![Desktop with animation](https://github.com/user-attachments/assets/a2f2e80f-1436-49af-bbf9-985979c17f62)
+
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/Ronit Raj) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ronitraj7095) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ronitraj7095@gmail.com) 
